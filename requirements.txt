@@ -1,0 +1,16 @@
+torch>=2.0
+transformers>=4.30
+fair-esm
+shap
+captum
+scikit-learn
+optuna
+pandas
+numpy
+scipy
+matplotlib
+seaborn
+plotly
+streamlit
+pyvis
+biopython
